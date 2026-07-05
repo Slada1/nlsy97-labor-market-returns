@@ -83,7 +83,7 @@ source venv/bin/activate          # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # 4. Launch Jupyter
-jupyter notebook notebooks/Labor_Market_Returns_NLSY97.ipynb
+jupyter notebook notebooks/Project 1 Analyzing Labor Market Returns.ipynb
 ```
 
 ---
