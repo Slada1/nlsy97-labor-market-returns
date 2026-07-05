@@ -49,7 +49,7 @@ nlsy97-labor-market-returns/
 │   ├── NLSY97.xlsx
 │   └── data_dictionary.csv
 ├── notebooks/
-│   └── Labor_Market_Returns_NLSY97.ipynb
+│   └── Project 1 Analyzing Labor Market Returns.ipynb
 ├── images/                  # Key output visualizations (no code execution needed)
 ├── requirements.txt
 └── docs/
