@@ -90,14 +90,16 @@ jupyter notebook notebooks/Labor_Market_Returns_NLSY97.ipynb
 
 ## Key Visuals & Outputs
 
-> **Note**: All images below are pre-generated so you can review results without running any code.
+Here are the main outputs from the analysis:
 
-**Recommended images to include** (add these to the `images/` folder):
+### Regression Results Table
+![Regression Results](images/regression_results_table.png)
 
-- `regression_results_table.png` — Main OLS regression output with coefficients and diagnostics
-- `residuals_vs_fitted.png` — Model diagnostic plot
-- `education_experience_interaction.png` — Visualization of how returns to education change with experience
-- `key_findings_summary.png` — Clean summary slide of main business insights
+### Model Diagnostics (Residuals vs Fitted)
+![Residuals vs Fitted](images/residuals_vs_fitted.png)
+
+### Income by Gender
+![Log Annual Income by Gender](images/income_by_gender_boxplot.png)
 
 ---
 
