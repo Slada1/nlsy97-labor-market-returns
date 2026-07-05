@@ -40,6 +40,23 @@ These findings have direct implications for **talent development ROI**, **skills
 
 ---
 
+## Key Variables
+
+The analysis uses the following core variables from the cleaned NLSY97 sample (n = 3,570). All variables were inspected for missing values, distributions, and multicollinearity as part of the modeling process.
+
+For the complete data dictionary (including raw/source variables like `TotalWeeksExp`, `annual_income`, and `gender`), see [`data/data_dictionary.csv`](data/data_dictionary.csv).
+
+| Variable     | Description                                              | Type        | Notes / Derivation |
+|--------------|----------------------------------------------------------|-------------|--------------------|
+| `log_income` | Natural logarithm of annual earnings                     | Continuous  | Dependent variable. Enables percentage interpretations of coefficients. |
+| `educ`       | Years of education completed                             | Continuous  | Primary independent variable of interest (human capital). |
+| `exper`      | Years of work experience                                 | Continuous  | Derived: `TotalWeeksExp / 52`. |
+| `exper_educ` | Interaction term: `exper × educ`                         | Continuous  | Created to test whether returns to education decline as experience increases (partial substitutes). |
+| `male`       | Binary gender indicator                                  | Binary      | 1 = male, 0 = female. Controls for persistent earnings differences. |
+| `AFQT`       | Armed Forces Qualification Test score (cognitive ability)| Continuous  | Standardized measure of aptitude/problem-solving ability. |
+| `m_college`  | Mother completed college                                 | Binary      | 1 = yes, 0 = no. Proxy for family background and intergenerational human capital. |
+---
+
 ## Repository Structure
 
 ```
