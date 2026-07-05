@@ -1,0 +1,11 @@
+variable_name,description,type,source,notes
+educ,Years of education completed,Continuous,NLSY97,Self-reported highest grade completed
+exper,Years of work experience,Continuous,Derived,Calculated as TotalWeeksExp / 52
+log_income,Natural log of annual income,Continuous,Derived,log(annual_income) for regression modeling
+exper_educ,Interaction term: experience × education,Continuous,Derived,Created to test whether returns to education decline with experience
+male,Binary indicator for male,Binary,NLSY97,1 = male, 0 = female
+AFQT,Armed Forces Qualification Test score (cognitive ability),Continuous,NLSY97,Standardized measure of cognitive ability/aptitude
+m_college,Mother has college degree,Binary,NLSY97,1 = mother completed college, 0 = otherwise
+annual_income,Annual earnings (raw),Continuous,NLSY97,Self-reported annual income (used to create log_income)
+TotalWeeksExp,Total weeks of work experience,Continuous,NLSY97,Raw weeks variable used to derive 'exper'
+gender,Gender (string),Categorical,NLSY97,Used to create binary 'male' variable
